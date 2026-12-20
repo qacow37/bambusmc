@@ -67,6 +67,16 @@ public final class Plugin extends JavaPlugin {
                     this
                 );
         }
+        if (this.config.cactus.enabled) {
+            this.getServer().getPluginManager()
+                .registerEvents(
+                    new CactusListener(
+                        this,
+                        this.config.cactus
+                    ),
+                    this
+                );
+        }
     }
 
     @Override

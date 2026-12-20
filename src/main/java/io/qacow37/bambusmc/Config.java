@@ -93,12 +93,22 @@ public final class Config {
             }
         }
     }
+    public final class Cactus {
+        public final boolean enabled;
+        public final boolean preventDestroyingItems;
+
+        public Cactus(ConfigurationSection config) {
+            this.enabled = config.getBoolean("enabled");
+            this.preventDestroyingItems = config.getBoolean("prevent-destroying-items");
+        }
+    }
 
     public final Minecart minecart;
     public final Anvil anvil;
     public final Enchanting enchanting;
     public final Farmland farmland;
     public final Villager villager;
+    public final Cactus cactus;
 
     public Config(ConfigurationSection config) {
         this.minecart = new Minecart(
@@ -124,6 +134,11 @@ public final class Config {
         this.villager = new Villager(
             config.getConfigurationSection(
                 "villager"
+            )
+        );
+        this.cactus = new Cactus(
+            config.getConfigurationSection(
+                "cactus"
             )
         );
     }

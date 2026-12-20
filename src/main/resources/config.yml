@@ -26,3 +26,7 @@ villager:
   enabled: false
   disabled-jobs:
     - "minecraft:farmer"
+
+cactus:
+  enabled: false
+  prevent-destroying-items: false
