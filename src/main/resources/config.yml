@@ -30,3 +30,7 @@ villager:
 cactus:
   enabled: false
   prevent-destroying-items: false
+
+end:
+  enabled: false
+  end-portal-prevents-fall-damage: false

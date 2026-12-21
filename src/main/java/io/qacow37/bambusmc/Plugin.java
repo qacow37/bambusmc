@@ -77,6 +77,16 @@ public final class Plugin extends JavaPlugin {
                     this
                 );
         }
+        if (this.config.end.enabled) {
+            this.getServer().getPluginManager()
+                .registerEvents(
+                    new EndListener(
+                        this,
+                        this.config.end
+                    ),
+                    this
+                );
+        }
     }
 
     @Override

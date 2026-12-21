@@ -102,6 +102,15 @@ public final class Config {
             this.preventDestroyingItems = config.getBoolean("prevent-destroying-items");
         }
     }
+    public final class End {
+        public final boolean enabled;
+        public final boolean endPortalPreventsFallDamage;
+
+        public End(ConfigurationSection config) {
+            this.enabled = config.getBoolean("enabled");
+            this.endPortalPreventsFallDamage = config.getBoolean("end-portal-prevents-fall-damage");
+        }
+    }
 
     public final Minecart minecart;
     public final Anvil anvil;
@@ -109,6 +118,7 @@ public final class Config {
     public final Farmland farmland;
     public final Villager villager;
     public final Cactus cactus;
+    public final End end;
 
     public Config(ConfigurationSection config) {
         this.minecart = new Minecart(
@@ -139,6 +149,11 @@ public final class Config {
         this.cactus = new Cactus(
             config.getConfigurationSection(
                 "cactus"
+            )
+        );
+        this.end = new End(
+            config.getConfigurationSection(
+                "end"
             )
         );
     }
