@@ -1,36 +1,79 @@
+# Module for configuring minecarts
 minecart:
   enabled: false
+
+  # Max and Min Speed of minecarts.
+  # Called `max-speed` out of legacy reasons.
   max-speed:
     min: 8
     max: 8
+
+  # Boost block a powered rail must
+  # be placed on top for the minecart
+  # to accelerate to max-speed.max.
   boost-block: "minecraft:redstone_block"
 
+# Module for configuring anvils
 anvil:
   enabled: false
+
+  # Set the too-expensive cap of the anvil.
   too-expensive: 40
+
+  # Apply an addition and multiplication
+  # to the anvils repair and enchantment
+  # cost.
   cost:
     additional: 0
     multiplier: 1
 
+# Module for configuration enchanting
 enchanting:
   enabled: false
+
+  # Makes the enchantment level be
+  # the cost XP cost of the enchantment
+  # itself.
+  #
+  # Example:
+  # A level 30 enchantment takes
+  # 30 levels instead of 3.
   level-as-cost: false
+
+  # Enchantments to disable
   disabled-enchantments:
     - "minecraft:mending"
 
+# Module for configuring farmlands
 farmland:
   enabled: false
+
+  # Protect farmlands from mobs
+  # and players.
   protect: false
 
+# Module for configuring villages
 villager:
   enabled: false
+
+  # Villager jobs to disable.
+  # Makes player unable to interact
+  # with them.
   disabled-jobs:
     - "minecraft:farmer"
 
+# Module for configuring cacti
 cactus:
   enabled: false
+
+  # Prevents cacti from destroying
+  # any items.
   prevent-destroying-items: false
 
+# Module for configuring end
 end:
   enabled: false
+
+  # If enabled, jumping through an end portal
+  # will mitigate fall damage.
   end-portal-prevents-fall-damage: false
